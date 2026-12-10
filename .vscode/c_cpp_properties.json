@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "Windows x64",
+            "includePath": [
+                "${workspaceFolder}/build/_deps/freeglut-src/include"
+            ],
+            "defines": [
+                "FREEGLUT_STATIC",
+                "FREEGLUT_LIB_PRAGMAS=0"
+            ],
+            "intelliSenseMode": "windows-msvc-x64",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}

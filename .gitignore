@@ -1,0 +1,16 @@
+# CMake build directories
+/build/
+/out/
+/cmake-build-*/
+
+# Local CMake and Visual Studio settings
+/CMakeUserPresets.json
+/.vs/
+*.vcxproj.user
+*.suo
+
+# MSVC outputs from compiling an exercise directly
+*.obj
+*.exe
+*.pdb
+*.ilk
